@@ -104,7 +104,7 @@ process_directory() {
         echo "Warning: Skipping '$file' because it is not readable." >&2
         continue
       fi
-      if head -n 1 -- "$file" | grep -q '^#!'; then
+      if grep -q '^#!' < <(head -n 1 -- "$file"); then
         # BSD chmod stops parsing options at the mode operand, so a "--"
         # placed after the mode would be read as a file name.
         if ! chmod -- +x "$file"; then
