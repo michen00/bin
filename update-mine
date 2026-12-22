@@ -198,7 +198,7 @@ while read -r BRANCH; do
   # Skip branches checked out in another worktree. git refuses to check out
   # such a branch here, and forcing the checkout would change the branch in
   # the worktree that has it checked out.
-  if printf '%s\n' "$OTHER_WORKTREE_BRANCHES" | grep -Fxq -- "$BRANCH"; then
+  if grep -Fxq -- "$BRANCH" <<< "$OTHER_WORKTREE_BRANCHES"; then
     echo "Warning: Skipping branch $BRANCH because it is checked out in another worktree. Update it from that worktree." >&2
     continue
   fi
