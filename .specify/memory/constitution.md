@@ -101,16 +101,8 @@ Scripts and test files MUST have both a shebang and the executable bit; neither 
 
 This constitution supersedes all other development practices and guidelines. All pull requests and code reviews MUST verify compliance with these principles.
 
-**Amendment Process**: Amendments require documentation of the proposed change and its rationale, an impact analysis naming every script the change puts in violation, and a version increment per the policy below. An amendment MAY create known deviations, provided it lists them in a Known Deviations section after § Governance, with one entry per rule that names each file that violates it. A rule is written for the behavior wanted, not weakened to match the behavior present, so each deviation is resolved by changing the file that violates the rule. The change that resolves a deviation removes its entry, and removes the section when no entries remain. Removing an entry needs no version increment.
-
-**Versioning Policy**:
-
-- MAJOR: Backward incompatible principle removals or redefinitions
-- MINOR: New principle added or materially expanded guidance
-- PATCH: Clarifications, wording improvements, typo fixes
+**Amendment Process**: Amendments require documentation of the proposed change and its rationale, and an impact analysis naming every script the change puts in violation. Git history records each amendment; this file carries no version number. An amendment MAY create known deviations, provided it lists them in a Known Deviations section after § Governance, with one entry per rule that names each file that violates it. A rule is written for the behavior wanted, not weakened to match the behavior present, so each deviation is resolved by changing the file that violates the rule. The change that resolves a deviation removes its entry, and removes the section when no entries remain.
 
 **Compliance Review**: A pull request that violates a principle MUST say so and justify it. Nothing in this repository blocks a merge on constitution grounds; the check is a human one.
 
 **Discoverability**: `CONTRIBUTING.md` MUST link to this file.
-
-**Version**: 1.2.0 | **Ratified**: 2026-01-18 | **Last Amended**: 2026-09-22
